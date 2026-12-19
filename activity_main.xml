@@ -1,0 +1,45 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#11131B" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Edward AI Translator" android:textColor="#FFFFFF"
+            android:textSize="25sp" android:textStyle="bold" android:layout_marginTop="18dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="مترجم هوشمند انگلیسی و فارسی" android:textColor="#AEB3C5"
+            android:textSize="14sp" android:layout_marginTop="6dp" android:layout_marginBottom="20dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="متن یا اصطلاح را وارد کن" android:textColor="#D8D9E3" android:textSize="14sp"/>
+        <EditText android:id="@+id/inputText" android:layout_width="match_parent"
+            android:layout_height="140dp" android:gravity="top|start" android:padding="14dp"
+            android:hint="مثلاً: Prom with me" android:textColor="#FFFFFF"
+            android:hintTextColor="#85899B" android:backgroundTint="#7568D9"
+            android:inputType="textMultiLine|textCapSentences" android:background="#242735"
+            android:layout_marginTop="8dp"/>
+        <Button android:id="@+id/translateButton" android:layout_width="match_parent"
+            android:layout_height="52dp" android:text="ترجمه هوشمند ✨"
+            android:textAllCaps="false" android:textStyle="bold"
+            android:layout_marginTop="14dp"/>
+        <TextView android:id="@+id/statusText" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textColor="#B9BBD0"
+            android:textSize="13sp" android:layout_marginTop="12dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="نتیجه ترجمه" android:textColor="#D8D9E3"
+            android:textSize="14sp" android:layout_marginTop="18dp"/>
+        <TextView android:id="@+id/resultText" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="150dp"
+            android:padding="16dp" android:text="ترجمه اینجا نمایش داده می‌شود."
+            android:textColor="#FFFFFF" android:textSize="16sp"
+            android:background="#242735" android:layout_marginTop="8dp"/>
+        <Button android:id="@+id/copyButton" android:layout_width="match_parent"
+            android:layout_height="48dp" android:text="کپی ترجمه"
+            android:textAllCaps="false" android:layout_marginTop="10dp"/>
+        <Button android:id="@+id/settingsButton" android:layout_width="match_parent"
+            android:layout_height="48dp" android:text="تنظیم کلید هوش مصنوعی"
+            android:textAllCaps="false" android:layout_marginTop="18dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="برای ترجمه، اینترنت و کلید API لازم است. کلید فقط روی همین گوشی ذخیره می‌شود؛ آن را برای کسی نفرست."
+            android:textColor="#9297AA" android:textSize="12sp" android:layout_marginTop="12dp"/>
+    </LinearLayout>
+</ScrollView>
